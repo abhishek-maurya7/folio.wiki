@@ -44,9 +44,9 @@
 
 
 ## Phase 5:
-✘ 19. Testing: Frontend, UI, SEO,
+✘ 19. **Testing: Frontend, UI, SEO,**
 
-✘ 20. Testing: Backend, Database Integration, PHP practices  
+✘ 20. **Testing: Backend, Database Integration, PHP practices ** 
 
 ✘ 21. Fixes
 
