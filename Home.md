@@ -1,7 +1,4 @@
 ## Full Roadmap for Folio Development
-
-***
-
 ### Phase 1: End Date 5th September
 1. Backend: Initial User Database (For SignIn and SignUp)
 2. Login Page
