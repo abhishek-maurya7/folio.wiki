@@ -4,9 +4,9 @@
 
 ***
 
-✔1. Backend: Initial User Database (For SignIn and SignUp)
-✔2. Login Page 
-✔3. Sign Up page
+1. Backend: Initial User Database (For SignIn and SignUp)
+2. Login Page
+3. Sign Up page
 4. Backend: Session and Cookies
 5. Research: Formating Link with {username} in the link (eg. https://example.com/)
 6. Test Implementation for https://example.com/{username} page
