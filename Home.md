@@ -23,7 +23,7 @@
 ✘ 10. _PHP for 9*_
 
 ## Phase 3:
-✘ 11. **Design: Structure for Main Portfolio** (_Mockup or Rough Drawing: Shashank_)
+✘ 11.** Design: Structure for Main Portfolio** (_Mockup or Rough Drawing: Shashank_)
 
 ✘ 12. FrontEnd: Implementation of Design
 
