@@ -1,5 +1,3 @@
-# Welcome to the folio wiki!
-
 ## Full Roadmap for Folio Development
 
 ***
