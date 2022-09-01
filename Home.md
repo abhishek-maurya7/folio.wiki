@@ -58,6 +58,6 @@
 ✘ 24. **Retesting**
 
 ## Phase 7:
-✘ 25. Deployment
+✘ 25. **Deployment**
 
-✘ 26. Real-Time Database connection
+✘ 26. **Real-Time Database connection**
