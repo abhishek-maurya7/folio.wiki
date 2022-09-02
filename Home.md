@@ -7,7 +7,7 @@
 
 ✔ 3. Sign Up page
 
-✘ 4. _Backend: Session and Cookies_
+✔ 4. _Backend: Session, Password Hashing, Logout, Cookie(Pending)_
 
 ✘ 5. **Research: Formating Link with {username} in the link (eg. https://example.com/{username})**
 
