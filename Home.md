@@ -11,16 +11,16 @@
 
 ✘ 5. **Research: Formating Link with {username} in the link (eg. https://example.com/{username})**
 
-✘ 6. Test Implementation for https://example.com/{username} page
+✔ 6. Test Implementation for https://example.com/{username} page
 
 ## Phase 2:
-✘ 7. **Design: Form Structure (list of data to be collected from form)**
+✔ 7. **Design: Form Structure (list of data to be collected from form)**
 
-✘ 8. _Backend: Database for point 7*_
+✔ 8. _Backend: Database for point 7*_
 
-✘ 9. Implementation of point 7*
+✔ 9. Implementation of point 7*
 
-✘ 10. _PHP for 9*_
+✔ 10. _PHP for 9*_
 
 ## Phase 3:
 ✘ 11. **Design: Structure for Main Portfolio** (_Mockup or Rough Drawing: Shashank_)
