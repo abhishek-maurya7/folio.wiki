@@ -9,7 +9,7 @@
 
 ✔ 4. _Backend: Session, Password Hashing, Logout, Cookie(Pending)_
 
-✘ 5. **Research: Formating Link with {username} in the link (eg. https://example.com/{username})**
+✔ 5. **Research: Formating Link with {username} in the link (eg. https://example.com/{username})**
 
 ✔ 6. Test Implementation for https://example.com/{username} page
 
